@@ -11,7 +11,7 @@ A black and white monochrome theme for Zed Editor inspired by Omarchy Ash style.
 ### Design Philosophy
 
 - **Monochromatic palette** - All syntax highlighting uses shades of gray derived from the base color `#131414`
-- **Distraction-free** - Minimal visual noise lets you focus on your code
+- **Distraction-free** - Minimal visual noise
 
 ## Inspiration
 
